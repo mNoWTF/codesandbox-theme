@@ -1,0 +1,49 @@
+{
+  "name": "cdsndbx",
+  "displayName": "CdSndbx Theme",
+  "description": "A CodeSandbox-inspired theme for VSCode.",
+  "version": "0.0.2",
+  "author": "mNoWTF",
+  "publisher": "mnowtf",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mNoWTF/codesandbox-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mNoWTF/codesandbox-theme/issues"
+  },
+  "homepage": "https://github.com/mNoWTF/codesandbox-theme#readme",
+  "engines": {
+    "vscode": "^1.101.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "codesandbox"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "CodeSandbox Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/codesandbox-dark.json"
+      },
+      {
+        "label": "CodeSandbox Light",
+        "uiTheme": "vs",
+        "path": "./themes/codesandbox-light.json"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "galleryBanner": {
+    "color": "#161616"
+  }
+}
